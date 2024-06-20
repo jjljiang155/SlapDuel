@@ -5,9 +5,6 @@ using UnityEngine;
 
 public class TapNHold : MonoBehaviour
 {
-
-
-
     private void OnEnable()
     {
         LevelManager.Instance.OnLevelFinish.AddListener(() => PlayerPrefs.SetInt("TapNHold", 1));

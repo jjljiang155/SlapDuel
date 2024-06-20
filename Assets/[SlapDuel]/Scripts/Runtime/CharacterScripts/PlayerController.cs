@@ -50,7 +50,7 @@ public class PlayerController : MonoBehaviour
     {
         Events.OnAIDie.RemoveListener(OnAiDie);
         Health.PlayerOnGetDamage.RemoveListener(OnPlayerDie);
-        LevelManager.Instance.OnLevelStart.AddListener(CanvasOpen);
+        LevelManager.Instance.OnLevelStart.RemoveListener(CanvasOpen);
     }
 
 

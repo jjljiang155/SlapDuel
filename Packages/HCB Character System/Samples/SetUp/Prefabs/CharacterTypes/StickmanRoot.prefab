@@ -16,19 +16,6 @@ MonoBehaviour:
   smoothSpeed: 20
   extrapolateRotation: 0
   updateType: 0
---- !u!114 &5008931290128995803
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3436062451254024617}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: af9c56f69127f45cd95b3f39503db56d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  SkinID: Red
 --- !u!1 &6613410098949806928
 GameObject:
   m_ObjectHideFlags: 0
@@ -38,7 +25,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7128671267401013194}
-  - component: {fileID: 6464050210303255386}
   - component: {fileID: 3561872016354654968}
   m_Layer: 12
   m_Name: StickmanRoot
@@ -63,18 +49,6 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &6464050210303255386
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6613410098949806928}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ef0a6dd84a5d84ed9ac9270517a85e02, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &3561872016354654968
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -103,19 +77,6 @@ MonoBehaviour:
   smoothSpeed: 20
   extrapolateRotation: 0
   updateType: 0
---- !u!114 &6272835528161574777
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7882158995870285865}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: af9c56f69127f45cd95b3f39503db56d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  SkinID: None
 --- !u!1001 &1883360351992139195
 PrefabInstance:
   m_ObjectHideFlags: 0

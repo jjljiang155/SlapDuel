@@ -121,8 +121,8 @@ namespace HCB.Core
 
         public void FinishLevel()
         {
-            //if (!IsLevelStarted)
-            //    return;
+            if (!IsLevelStarted)
+                return;
             IsLevelStarted = false;
             OnLevelFinish.Invoke();
         }
